@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello world, I'm QuietMaple75 ✨
 
-<!--
-**QuietMaple75/QuietMaple75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer. Ship small, ship often.
 
-Here are some ideas to get you started:
+Hi there! Building CLI tools · Computer engineering student · TypeScript · fishing & camping 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Learning C++ and Elixir; Exploring APIs; Building a tiny web service.
+
+**Languages:** Native Swedish, fluent Dutch
+
+**A few things about me:** Game developer · Ruby.
+
+**Curious about:** side projects and databases
+
+**Off-screen:** Enjoys coffee brewing and painting. Trying to keep the plants alive.
+
+**Daily drivers:** `Go` · `JavaScript` · `HTML & CSS` · `Swift` · `Go & Docker` · `Python & PyTorch` · `R`
+
+Cheers!
